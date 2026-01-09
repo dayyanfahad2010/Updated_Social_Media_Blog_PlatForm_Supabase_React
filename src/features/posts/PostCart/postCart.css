@@ -1,0 +1,88 @@
+.post {
+  max-width: 600px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  font-family: system-ui, sans-serif;
+  margin: 40px auto;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.user {
+  display: flex;
+  gap: 10px;
+}
+
+.user img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.user h4 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.user span {
+  font-size: 12px;
+  color: #888;
+}
+
+.menu {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.post-text {
+  margin: 14px 0;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.post-image {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.post-footer {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.post-actions {
+  display: flex;
+  border-top: 1px solid #eee;
+  margin-top: 10px;
+}
+
+.post-actions button {
+  flex: 1;
+  background: none;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.post-actions button:hover {
+  background: #f5f5f5;
+}
+
+.post-actions .active {
+  color: #e0245e;
+  font-weight: 600;
+}
